@@ -23,7 +23,7 @@
  <span class="size" id="size"></span>
  <a class="open" href="sitio.html" target="_blank" rel="noopener">Abrir sitio solo</a>
 </div>
-<main class="stage" id="stage"><div class="dev" id="dev"><iframe src="sitio.html" title="Landing de Baus"></iframe></div></main>
+<main class="stage" id="stage"><div class="dev" id="dev"><iframe title="Landing de Baus"></iframe></div></main>
 <script>
 {
 const V={desktop:[1440,900,0,28],tablet:[834,1112,44,44],mobile:[390,844,28,28]};
@@ -47,7 +47,9 @@ document.querySelector('.tabs').addEventListener('keydown',e=>{
  if(!/Arrow(Left|Right)/.test(e.key))return;
  const n=tabs[(tabs.findIndex(b=>b.dataset.v===cur)+(e.key==='ArrowRight'?1:2))%3];n.focus();go(n.dataset.v);
 });
-const F={landing:'sitio.html',blog:'blog.html',nota:'nota.html',cobertura:'cobertura.html'},frame=document.querySelector('iframe'),pagina=$('pagina');
+const q='?v='+Date.now(); // siempre la última versión, sin esperar al caché
+const F={landing:'sitio.html'+q,blog:'blog.html'+q,nota:'nota.html'+q,cobertura:'cobertura.html'+q},frame=document.querySelector('iframe'),pagina=$('pagina');
+frame.src=F.landing;
 pagina.addEventListener('change',()=>{frame.src=F[pagina.value];document.querySelector('.open').href=F[pagina.value]});
 addEventListener('message',e=>{ // el sitio avisa en qué página está
  const p=e.data?.bausPagina;
