@@ -11,7 +11,7 @@
 
   /* Degradados: salen de Noche. El lineal es el de la landing. */
   --degradado: linear-gradient(90deg, #0A0C23, #0B0E2F 42%, #101243);
-  --degradado-reels: url("descargas/recursos/degradado-reels.png") center / 100% 100%;
+  --degradado-reels: url("../descargas/recursos/degradado-reels.png") center / 100% 100%;
 
   /* Neutros de apoyo del manual */
   --texto-suave: #4A4E6E;
