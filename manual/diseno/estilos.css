@@ -71,12 +71,12 @@ main { margin-left: var(--lado); }
 
 /* Bloques */
 .lamina { display: grid; place-items: center; aspect-ratio: 16 / 10; }
-.f-suave { background: var(--fondo-suave); }
+.f-suave { background: var(--blanco); box-shadow: inset 0 0 0 1px var(--linea); }
 .f-blanco { background: var(--blanco); box-shadow: inset 0 0 0 1px var(--linea); }
 .f-verde { background: var(--verde); }
 .f-noche { background: var(--noche); }
 .f-menta { background: var(--menta); }
-.muestra { background: var(--fondo-suave); display: grid; place-items: center; padding: clamp(56px, 11vw, 150px) 12%; margin-bottom: 40px; }
+.muestra { background: var(--blanco); box-shadow: inset 0 0 0 1px var(--linea); display: grid; place-items: center; padding: clamp(56px, 11vw, 150px) 12%; margin-bottom: 40px; }
 .muestra img { width: 100%; max-width: 760px; }
 
 .fichas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 24px; }
@@ -112,7 +112,7 @@ button.bajar { font-family: var(--informativa); color: inherit; background: none
 .ecosistema .activa p { color: var(--noche); font-weight: 700; }
 .ecosistema img { height: clamp(22px, 2.6vw, 36px); width: auto; margin-top: 18px; }
 
-.resguardos { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 24px; background: var(--fondo-suave); padding: clamp(24px, 5vw, 64px); margin-bottom: 40px; }
+.resguardos { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 24px; background: var(--blanco); box-shadow: inset 0 0 0 1px var(--linea); padding: clamp(24px, 5vw, 64px); margin-bottom: 40px; }
 .resguardos figure { margin: 0; flex: var(--w) 1 0; }
 .resguardos figure > svg { display: block; width: 100%; height: auto; overflow: visible; }
 .area, .signo { vector-effect: non-scaling-stroke; stroke: var(--verde); stroke-width: 1; }
@@ -132,7 +132,7 @@ button.bajar { font-family: var(--informativa); color: inherit; background: none
 .formatos label { position: relative; cursor: pointer; }
 .formatos input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
 .formatos label span { display: flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid var(--noche); border-radius: 99px; font-weight: 500; }
-.formatos label:hover span { background: var(--fondo-suave); }
+.formatos label:hover span { background: color-mix(in srgb, var(--menta) 16%, var(--blanco)); }
 .formatos input:checked + span { background: var(--noche); color: var(--blanco); }
 .formatos input:focus-visible + span { outline: 3px solid var(--verde); outline-offset: 3px; }
 .dato { color: var(--texto-suave); margin-bottom: 20px; }

@@ -290,7 +290,7 @@ MANUAL.niveles = {
             medidas: { titular: [20, 50], seccion: [18, 43], bajada: [9, 14], cuerpo: [8, 12], detalle: [7, 11] } },
           { nombre: "Merch", dato: "Remeras, bolsas y tazas. Se lee de 50 cm a 1 m", muestra: 56, unidad: "pt",
             medidas: { titular: [25, 84], bajada: [11, 23], detalle: [9, 18] },
-            nota: "Bordado, grabado y serigrafía tienen su propio mínimo: a confirmar con cada proveedor." },
+            nota: "Bordado, grabado y serigrafía tienen su propio mínimo, según el proveedor." },
           { nombre: "Cartelería", dato: "Afiches y señalética interior. Se lee de 1 a 3 m", muestra: 64, unidad: "pt",
             medidas: { titular: [50, 250], seccion: [45, 215], bajada: [21, 70], cuerpo: [20, 60], detalle: [18, 53] } },
           { nombre: "Vía pública", dato: "Se mide por la altura de la mayúscula, según la distancia", muestra: 64, unidad: "cm",
