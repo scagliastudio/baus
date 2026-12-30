@@ -1,6 +1,6 @@
 /* Arma el manual a partir de contenido/. No contiene textos de marca. */
 {
-  const ESTADOS = { aprobado: "Aprobado", revision: "En revisión", proximamente: "Próximamente" };
+  const ESTADOS = { proximamente: "Próximamente" };
   const $ = s => document.querySelector(s);
   const ruta = (id, f = "svg") => `descargas/logos/${id}.${f}`;
   const slug = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -13,7 +13,8 @@
     c.estado = e.every(x => x === "proximamente") ? "proximamente" : e.every(x => x !== "revision") ? "aprobado" : "revision";
   }
 
-  const estado = e => `<span class="estado ${e}">${ESTADOS[e]}</span>`;
+  // En la entrega solo se muestra lo que falta: "Próximamente". Los demás estados quedan en los contenidos, sin verse.
+  const estado = e => e === "proximamente" ? `<span class="estado ${e}">${ESTADOS[e]}</span>` : "";
   const img = (id, alt, ancho) => `<img src="${ruta(id)}" alt="${alt}"${ancho ? ` style="width:${ancho}%"` : ""}>`;
   const enlace = (href, nombre, f) => `<a class="bajar" href="${href}" download="${href.split("/").pop()}" aria-label="Descargar ${nombre} en ${f.toUpperCase()}">${f.toUpperCase()}</a>`;
   const bajar = (id, nombre = id) => `<div class="bajadas">${["svg", "pdf", "png"].map(f => enlace(ruta(id, f), nombre, f)).join("")}</div>`;

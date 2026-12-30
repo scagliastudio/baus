@@ -1,7 +1,7 @@
 window.MANUAL = {
   version: "1.2",
   fecha: "30 de diciembre de 2026",
-  bajada: "Una guía simple para usar la marca BausPet. Cada sección indica su estado.",
+  bajada: "Una guía simple para usar la marca BausPet.",
   capitulos: [
     { id: "esencia", numero: "0", titulo: "Esencia", resumen: "Quiénes somos y cómo hablamos.",
       secciones: [] /* contenido/esencia.js */ },

@@ -32,9 +32,6 @@ main { margin-left: var(--lado); }
 /* Estados */
 .estado { display: inline-flex; align-items: center; gap: 8px; flex: none; font-size: 14px; font-weight: 500; line-height: 1; padding: 7px 13px 7px 11px; border-radius: 99px; border: 1px solid var(--noche); white-space: nowrap; letter-spacing: 0; }
 .estado::before { content: ""; width: 7px; height: 13px; border-radius: 50%; border: 1px solid currentColor; }
-.estado.aprobado { background: var(--menta); border-color: var(--menta); }
-.estado.aprobado::before { background: var(--noche); }
-.estado.revision::before { background: linear-gradient(0deg, currentColor 50%, transparent 50%); }
 .estado.proximamente { color: var(--texto-suave); border-color: var(--linea); }
 
 /* Inicio */
@@ -304,3 +301,4 @@ tbody th { font-weight: 700; }
 /* Cada degradado toma su valor de tokens.css. Va en clase para que la ruta de la imagen funcione en cualquier dirección. */
 .degradado { background: var(--degradado); }
 .degradado-reels { background: var(--degradado-reels); }
+.etiqueta:empty { display: none; }

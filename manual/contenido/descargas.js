@@ -46,7 +46,7 @@ MANUAL.capitulos.find(c => c.id === "descargas").secciones = [
     bloques: [{ tipo: "recursosArchivos", grupos: ["etiquetas", "degradados"] }] },
   { id: "historial", nombre: "Historial", estado: "aprobado", titulo: "Historial.",
     bloques: [{ tipo: "historial", items: [
-      { version: "1.2", fecha: "30 de diciembre de 2026", texto: "Nuevo verde: #005951, con más contraste sobre la menta. Secciones aprobadas; Color espera la prueba impresa." },
+      { version: "1.2", fecha: "30 de diciembre de 2026", texto: "Nuevo verde: #005951, con más contraste sobre la menta." },
       { version: "1.1", fecha: "30 de diciembre de 2026", texto: "Nueva menta: #7CECA9, más cerca del Pantone 353 C. Cambia en logotipos, recursos y composiciones." },
       { version: "1.0", fecha: "30 de diciembre de 2026", texto: "Entrega. Alineado con la landing. Logotipos en vector, versión con descriptor, equivalencias de tinta, usos incorrectos y bloques del UI Kit. Las máscaras de foto y la miscelánea quedan separadas." },
       { version: "0.15 a 0.26", fecha: "29 y 30 de diciembre de 2026", texto: "Decisiones de la landing: máscaras rectangulares, líneas de 2 px, uso de la menta, escala digital y reparto de la miscelánea." },
