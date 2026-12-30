@@ -5,7 +5,7 @@ MANUAL.niveles = {
   dato:      { nombre: "Dato destacado", peso: 700, alto: 1.1, inter: "-.02em", detalle: "Atkinson Bold", muestra: "Cecilia Gazcón" },
   seccion:   { nombre: "Título de sección", peso: 500, alto: 1.04, inter: "-.025em", detalle: "Atkinson Medium, acento en Lora", muestra: "Tres pasos." },
   bloque:    { nombre: "Título de apoyo", peso: 500, alto: 1.04, inter: "-.025em", detalle: "Atkinson Medium, acento en Lora", muestra: "Antes de <span>que preguntes</span>" },
-  entrada:   { nombre: "Entrada", peso: 400, alto: 1.38, inter: "-.01em", detalle: "Atkinson Regular, destacados en bold", muestra: "Que usás con <b>tu veterinario de siempre.</b>" },
+  entrada:   { nombre: "Entrada", peso: 400, alto: 1.38, inter: "-.01em", detalle: "Atkinson Regular, destacados en bold", muestra: "Que usás con <b>tu veterinario de confianza.</b>" },
   bajada:    { nombre: "Bajada", peso: 400, alto: 1.5, detalle: "Atkinson Regular", muestra: "Seguí yendo a quien ya los conoce." },
   subtitulo: { nombre: "Subtítulo", peso: 700, alto: 1.2, detalle: "Atkinson Bold", muestra: "Elegís tu veterinario" },
   cuerpo:    { nombre: "Cuerpo", peso: 400, alto: 1.55, detalle: "Atkinson Regular", muestra: "Prevenir es parte de la rutina." },

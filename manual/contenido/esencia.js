@@ -25,7 +25,7 @@ MANUAL.capitulos.find(c => c.id === "esencia").secciones = [
   {
     id: "mision", nombre: "Misión", estado: "aprobado",
     titulo: "Qué hacemos", acento: "todos los días.",
-    bloques: [{ tipo: "cita", texto: "Cuidar a tu mascota toda su vida y darle el bienestar que merece, sin que tengas que elegir entre su salud y tu bolsillo.", uso: "En la web y en el kit de bienvenida. Hacia adentro, ordena qué servicios sumamos y cuáles no." }]
+    bloques: [{ tipo: "cita", texto: "Cuidar siempre a tu mascota y darle el bienestar que merece, sin que tengas que elegir entre su salud y tu bolsillo.", uso: "En la web y en el kit de bienvenida. Hacia adentro, ordena qué servicios sumamos y cuáles no." }]
   },
   {
     id: "vision", nombre: "Visión", estado: "aprobado",
@@ -36,7 +36,7 @@ MANUAL.capitulos.find(c => c.id === "esencia").secciones = [
     id: "proposito", nombre: "Propósito", estado: "aprobado",
     titulo: "Por qué", acento: "existimos.",
     bloques: [
-      { tipo: "cita", texto: "Hacer posible que cada mascota reciba el cuidado que necesita a lo largo de toda su vida.", uso: "Presentaciones institucionales, prensa, la sección «Quiénes somos» y el ingreso de personas al equipo." },
+      { tipo: "cita", texto: "Hacer posible que cada mascota reciba siempre el cuidado que necesita.", uso: "Presentaciones institucionales, prensa, la sección «Quiénes somos» y el ingreso de personas al equipo." },
       { tipo: "lectura", parrafos: [
         "Porque una urgencia no debería terminar en una cuenta. Cuando una mascota se enferma, hay que decidir rápido. Muchas familias lo hacen mirando dos cosas a la vez: cómo está ella y cuánto hay en el banco.",
         "Existimos para sacar la segunda de esa escena. Y para estar también los días en que no pasa nada: la vacuna, el control, el alimento, la duda de un martes a la noche."
@@ -125,7 +125,7 @@ MANUAL.capitulos.find(c => c.id === "esencia").secciones = [
         "Que esté bien también se cuida.",
         "Te lo explicamos como nos gustaría que nos lo expliquen a nosotros.",
         "Te acompaña todos los días. Acompañémoslo juntos.",
-        "Desde que llegó a tu casa, para toda la vida.",
+        "Desde que llegó a tu casa, siempre.",
         "Lo pensamos para Baus. Ahora es para tu mascota."
       ] },
       { tipo: "frases", titulo: "Antes de publicar, preguntate", items: [
