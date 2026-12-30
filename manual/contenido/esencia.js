@@ -5,7 +5,7 @@ MANUAL.capitulos.find(c => c.id === "esencia").secciones = [
     bloques: [
       { tipo: "lectura", parrafos: [
         "Por eso esta marca lleva su nombre. Nos acompañó en cada etapa y nosotros quisimos acompañarlo en la suya: en los controles, en los sustos y en los últimos años. Ahí entendimos lo difícil que era cuidarlo bien sin improvisar.",
-        "Trabajamos en salud desde hace más de 15 años. Sabemos cómo se organiza el cuidado de una persona: los controles, las urgencias, alguien que responde cuando hace falta. Para Baus no encontramos nada parecido.",
+        "Trabajamos en salud desde hace más de 20 años. Sabemos cómo se organiza el cuidado de una persona: los controles, las urgencias, alguien que responde cuando hace falta. Para Baus no encontramos nada parecido.",
         "Entonces decidimos crear lo que nos hubiera gustado tener: un plan que acompañe a cada mascota durante toda su vida, con su veterinario de siempre."
       ] },
       { tipo: "tabla", titulo: "Somos y no somos", columnas: ["Somos", "No somos"], filas: [
@@ -103,6 +103,7 @@ MANUAL.capitulos.find(c => c.id === "esencia").secciones = [
         ["Plan de salud para tu mascota", "Seguro, póliza, siniestro"],
         ["Te devolvemos en 24 horas", "Reintegro sujeto a evaluación"],
         ["No está cubierto", "No aplica, queda excluido"],
+        ["Días de espera", "Carencia, período de carencia"],
         ["Preexistencia, lo que ya tenía al ingresar", "Patología previa"],
         ["Perro, gata, o su nombre", "Perrito, michi, peludo"]
       ], nota: "«Cartilla» se usa solo para decir que no hay: «Sin cartilla». «Obra social» y «prepaga» se usan solo en anuncios de búsqueda." },

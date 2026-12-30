@@ -1,5 +1,5 @@
 MANUAL.niveles = {
-  titular:   { nombre: "Titular", peso: 500, alto: 0.98, inter: "-.035em", detalle: "Atkinson Medium, acento en Lora", muestra: "Para cuidarlos <span>toda la vida.</span>" },
+  titular:   { nombre: "Titular", peso: 500, alto: 0.98, inter: "-.035em", detalle: "Atkinson Medium, acento en Lora", muestra: "Para cuidarlos <span>siempre.</span>" },
   pagina:    { nombre: "Título de página interna", peso: 500, alto: 1.04, inter: "-.025em", detalle: "Atkinson Medium, acento en Lora", muestra: "Notas <span>para cuidarlos</span>" },
   cifra:     { nombre: "Cifra", peso: 400, alto: 1, detalle: "Lora Regular en pasos, Atkinson Medium en precios", muestra: "<span>1 2 3</span>" },
   dato:      { nombre: "Dato destacado", peso: 700, alto: 1.1, inter: "-.02em", detalle: "Atkinson Bold", muestra: "Cecilia Gazcón" },
