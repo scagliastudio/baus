@@ -46,6 +46,7 @@ MANUAL.capitulos.find(c => c.id === "descargas").secciones = [
     bloques: [{ tipo: "recursosArchivos", grupos: ["etiquetas", "degradados"] }] },
   { id: "historial", nombre: "Historial", estado: "aprobado", titulo: "Historial.",
     bloques: [{ tipo: "historial", items: [
+      { version: "1.6", fecha: "30 de diciembre de 2026", texto: "Historia nueva en Esencia, la misma de la landing." },
       { version: "1.5", fecha: "30 de diciembre de 2026", texto: "«Siempre» en lugar de «toda su vida» en misión, propósito y frases listas para usar." },
       { version: "1.4", fecha: "30 de diciembre de 2026", texto: "Ajustes del cliente: «Para cuidarlos siempre.», más de 20 años en salud, «días de espera» en voz y tono y capturas nuevas de la landing." },
       { version: "1.3", fecha: "30 de diciembre de 2026", texto: "Firma animada: apertura y cierre del logotipo, con video para descargar. Blanco de marca: #FEF9F1." },

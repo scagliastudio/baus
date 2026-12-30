@@ -91,7 +91,7 @@ MANUAL.niveles = {
         { tipo: "imagenes", items: [
           { img: "contenido/img/landing-noche.jpg", alt: "«Cómo funciona»: bloque noche con elipses en línea menta arriba a la derecha", ancho: 1440, alto: 673 },
           { img: "contenido/img/landing-menta.jpg", alt: "«Tu veterinaria está en Baus»: bloque menta con elipses en línea noche detrás de la foto", ancho: 1440, alto: 694 },
-          { img: "contenido/img/landing-historia.jpg", alt: "«Quiénes somos»: fondo blanco con la misma banda, espejada, detrás de la foto de un perro", ancho: 1440, alto: 701 },
+          { img: "contenido/img/landing-historia.jpg", alt: "«Quiénes somos»: fondo blanco con la misma banda, espejada, detrás de la foto de un perro", ancho: 1440, alto: 720 },
           { img: "contenido/img/landing-pie.jpg", alt: "Pie de la landing con la banda de elipses plenas sobre noche", ancho: 1440, alto: 491 }
         ] },
         { tipo: "puntos", items: [

@@ -1,12 +1,13 @@
 MANUAL.capitulos.find(c => c.id === "esencia").secciones = [
   {
     id: "historia", nombre: "Historia", estado: "aprobado",
-    titulo: "Baus fue", acento: "nuestra mascota.",
+    titulo: "Baus fue nuestra mascota.<br>", acento: "Por eso esta marca lleva su nombre.",
     bloques: [
       { tipo: "lectura", parrafos: [
-        "Por eso esta marca lleva su nombre. Nos acompañó en cada etapa y nosotros quisimos acompañarlo en la suya: en los controles, en los sustos y en los últimos años. Ahí entendimos lo difícil que era cuidarlo bien sin improvisar.",
-        "Trabajamos en salud desde hace más de 20 años. Sabemos cómo se organiza el cuidado de una persona: los controles, las urgencias, alguien que responde cuando hace falta. Para Baus no encontramos nada parecido.",
-        "Entonces decidimos crear lo que nos hubiera gustado tener: un plan que acompañe a cada mascota durante toda su vida, con su veterinario de siempre."
+        "Esta marca lleva su nombre porque fue Baus quien nos enseñó que cuidar también significa anticiparse, estar presentes y saber cómo actuar cuando algo no está bien.",
+        "Trabajamos en salud desde hace más de 20 años. Conocemos el valor de la prevención, de la continuidad del cuidado y de contar con alguien que nos acompañe en los momentos difíciles. Cuando necesitamos eso mismo para Baus, no lo encontramos.",
+        "Por eso decidimos crearlo. Un plan de salud pensado para acompañar a las mascotas en cada etapa de su vida, respetando el vínculo con su veterinario de confianza.",
+        "Lo que alguna vez quisimos para Baus, hoy queremos que esté al alcance de otras familias."
       ] },
       { tipo: "tabla", titulo: "Somos y no somos", columnas: ["Somos", "No somos"], filas: [
         ["Un plan de salud y bienestar para perros y gatos", "Un seguro, una prepaga adaptada ni un club de descuentos"],
