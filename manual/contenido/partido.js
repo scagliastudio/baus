@@ -213,7 +213,7 @@ MANUAL.niveles = {
       texto: "Cuatro colores. El blanco manda, la noche sostiene y la menta aparece como pulso. El ancho de cada franja indica cuánto se usa.",
       bloques: [
         { tipo: "paleta", items: [
-          { nombre: "Blanco", token: "blanco", hex: "#FFF9F0", parte: 41, texto: "Fondo. Un blanco cálido.", cmyk: "0 / 3 / 7 / 0", pantone: "Lo da el papel" },
+          { nombre: "Blanco", token: "blanco", hex: "#FEF9F1", parte: 41, texto: "Fondo. Un blanco cálido.", cmyk: "0 / 3 / 7 / 0", pantone: "Lo da el papel" },
           { nombre: "Noche", token: "noche", hex: "#0B0E3A", parte: 27, texto: "Logotipo, textos y fondos de acento.", cmyk: "100 / 90 / 15 / 65", pantone: "2765 C" },
           { nombre: "Menta", token: "menta", hex: "#7CECA9", parte: 18, texto: "Elipses, etiquetas y apoyos.", cmyk: "45 / 0 / 50 / 0", pantone: "353 C" },
           { nombre: "Verde", token: "verde", hex: "#005951", parte: 14, texto: "«Pet» en el logotipo, y acentos.", cmyk: "88 / 20 / 55 / 55", pantone: "561 C" }
