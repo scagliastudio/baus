@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landing Baus prototipo</title>
+<meta name="claude:search" content="Prototipo navegable de la landing de Baus, plan de salud para perros y gatos. Unas pestañas muestran el mismo sitio en desktop, tablet y mobile, dentro de un marco de dispositivo. Incluye la landing completa con cotizador, el blog con filtros y la tabla de cobertura de los planes, en blanco cálido, azul noche y menta, con fotos en máscaras redondeadas y bandas de elipses.">
+<meta name="robots" content="noindex, nofollow">
+<style>:root{--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light}*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0}body{background:var(--blanco);color:var(--noche);font:15px/1.4 var(--informativa);flex-direction:column;display:flex;overflow:hidden}.bar{background:var(--blanco);border-bottom:1px solid var(--linea);flex:none;align-items:center;gap:16px;padding:10px max(2vw,16px);display:flex}.bar h1{margin:0;font-size:16px;font-weight:700;line-height:1.25}.bar select{border:1.5px solid var(--linea);background:var(--blanco);min-height:44px;color:inherit;font:500 15px var(--informativa);border-radius:99px;padding:0 12px}.tabs{background:var(--fondo-suave);border-radius:99px;gap:4px;margin-inline:auto;padding:4px;display:flex}.tabs button{min-height:44px;color:inherit;font:600 15px/1 var(--informativa);cursor:pointer;background:0 0;border:0;border-radius:99px;align-items:center;gap:8px;padding:0 16px;display:flex}.tabs svg{fill:none;stroke:currentColor;stroke-width:2px;stroke-linecap:round;stroke-linejoin:round;width:18px;height:18px}.tabs button[aria-selected=true]{background:var(--noche);color:var(--blanco)}.tabs button:hover:not([aria-selected=true]){background:var(--blanco)}:focus-visible{outline:3px solid var(--verde);outline-offset:2px}.size{color:var(--texto-suave);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px}.open{color:inherit;border:1.5px solid var(--linea);white-space:nowrap;border-radius:99px;padding:10px 14px;font-weight:600;text-decoration:none}.open:hover{border-color:var(--noche)}.stage{flex:1;place-items:center;display:grid;position:relative;overflow:hidden}.dev{background:var(--noche);position:relative;box-shadow:0 30px 60px -24px #0b0e3a66}.dev iframe{background:var(--blanco);border:0;width:100%;height:100%;display:block}.dev[data-v=desktop]{border-radius:12px;padding:28px 0 0}.dev[data-v=desktop]:before{content:"";background:radial-gradient(circle at 5px 4.5px,var(--menta) 4px,transparent 4.5px),radial-gradient(circle at 23px 4.5px,var(--menta) 4px,transparent 4.5px),radial-gradient(circle at 41px 4.5px,var(--menta) 4px,transparent 4.5px);width:52px;height:9px;position:absolute;top:10px;left:14px}.dev[data-v=desktop] iframe{border-radius:0 0 12px 12px}.dev[data-v=tablet]{border-radius:36px;padding:22px}.dev[data-v=tablet] iframe{border-radius:14px}.dev[data-v=mobile]{border-radius:52px;padding:14px}.dev[data-v=mobile] iframe{border-radius:40px}@media (width<=900px){.size,.open{display:none}.tabs{margin-right:0}}@media (width<=560px){.bar{gap:8px}.bar h1{display:none}.bar select{max-width:150px}.tabs button{padding:0 14px}.tabs .l{clip-path:inset(50%);width:1px;height:1px;position:absolute;overflow:hidden}}</style>
+<link rel="icon" type="image/png" href="./img/icono-64.png">
+<link rel="apple-touch-icon" href="./img/icono-180.png">
+  <link rel="stylesheet" crossorigin href="./assets/tokens-DWujAeCp.css">
+</head>
+<body>
+<div class="bar">
+ <h1>Landing Baus</h1>
+ <select id="pagina" aria-label="Página"><option value="landing">Landing</option><option value="blog">Blog</option><option value="nota">Una nota</option><option value="cobertura">Qué cubre cada plan</option></select>
+ <div class="tabs" role="tablist" aria-label="Tamaño de pantalla">
+  <button role="tab" id="t-desktop" data-v="desktop"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span class="l">Desktop</span></button>
+  <button role="tab" id="t-tablet" data-v="tablet"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M11 18h2"/></svg><span class="l">Tablet</span></button>
+  <button role="tab" id="t-mobile" data-v="mobile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span class="l">Mobile</span></button>
+ </div>
+ <span class="size" id="size"></span>
+ <a class="open" href="sitio.html" target="_blank" rel="noopener">Abrir sitio solo</a>
+</div>
+<main class="stage" id="stage"><div class="dev" id="dev"><iframe src="sitio.html" title="Landing de Baus"></iframe></div></main>
+<script>
+{
+const V={desktop:[1440,900,0,28],tablet:[834,1112,44,44],mobile:[390,844,28,28]};
+const $=i=>document.getElementById(i),stage=$('stage'),dev=$('dev'),tabs=[...document.querySelectorAll('.tabs button')];
+let cur;
+const fit=()=>{
+ const [vw,vh,px,py]=V[cur],aw=stage.clientWidth-32,ah=stage.clientHeight-32,w=vw+px;
+ let h=vh+py,s=Math.min(1,aw/w);
+ if(cur==='desktop')h=ah/s;else s=Math.min(s,ah/h); // desktop ocupa todo el alto disponible
+ dev.style.cssText=`width:${w}px;height:${h}px;transform:scale(${s});margin:${(h*s-h)/2}px ${(w*s-w)/2}px`;
+ $('size').textContent=vw+' px'+(s<1?` · ${Math.round(s*100)} %`:'');
+};
+const show=v=>{
+ cur=V[v]?v:innerWidth<700?'mobile':'desktop';dev.dataset.v=cur;
+ tabs.forEach(b=>{const on=b.dataset.v===cur;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
+ fit();
+};
+const go=v=>{show(v);try{history.replaceState(null,'','#'+v)}catch{}};
+tabs.forEach(b=>b.addEventListener('click',()=>go(b.dataset.v)));
+document.querySelector('.tabs').addEventListener('keydown',e=>{
+ if(!/Arrow(Left|Right)/.test(e.key))return;
+ const n=tabs[(tabs.findIndex(b=>b.dataset.v===cur)+(e.key==='ArrowRight'?1:2))%3];n.focus();go(n.dataset.v);
+});
+const F={landing:'sitio.html',blog:'blog.html',nota:'nota.html',cobertura:'cobertura.html'},frame=document.querySelector('iframe'),pagina=$('pagina');
+pagina.addEventListener('change',()=>{frame.src=F[pagina.value];document.querySelector('.open').href=F[pagina.value]});
+addEventListener('message',e=>{ // el sitio avisa en qué página está
+ const p=e.data?.bausPagina;
+ if(e.source===frame.contentWindow&&Object.hasOwn(F,p)){pagina.value=p;document.querySelector('.open').href=F[p]}
+});
+show(location.hash.slice(1));
+const ro=new ResizeObserver(fit);ro.observe(stage);
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fuentes/atkinson-next.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Lora"; src: url("fuentes/lora.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+
+:root {
+  /* Paleta BausPet */
+  --blanco: #FFF9F0;
+  --noche: #0B0E3A;
+  --menta: #7CECA9;
+  --verde: #005951;
+
+  /* Degradados: salen de Noche. El lineal es el de la landing. */
+  --degradado: linear-gradient(90deg, #0A0C23, #0B0E2F 42%, #101243);
+  --degradado-reels: url("descargas/recursos/degradado-reels.png") center / 100% 100%;
+
+  /* Neutros de apoyo del manual */
+  --texto-suave: #4A4E6E;
+  --fondo-suave: #F5F1EA;
+  --linea: #D6D1C8;
+
+  /* Tipografías */
+  --informativa: "Atkinson Hyperlegible Next", Arial, sans-serif;
+  --afectiva: "Lora", Georgia, serif;
+
+  /* Movimiento */
+  --curva: cubic-bezier(.2, .7, .2, 1);
+}
