@@ -205,6 +205,13 @@ tbody th { font-weight: 700; }
 .fichas.recursos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 24px; }
 .fichas.recursos h4 { margin-top: 14px; }
 .fichas.recursos li > p { font-size: 15px; }
+/* Piezas completas: se muestran enteras, con su proporción y un borde fino. */
+[class*="piezas-"] .lamina, .con-piezas .lamina { aspect-ratio: auto; position: relative; box-shadow: none; }
+.con-piezas .lamina { justify-items: start; }
+.con-piezas .lamina img { max-height: 104px; width: auto !important; max-width: 100%; }
+[class*="piezas-"] .lamina img, .con-piezas .lamina img { outline: 1px solid var(--linea); outline-offset: -1px; }
+.fichas.recursos.piezas-banners { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 600px) { .fichas.recursos.piezas-banners { grid-template-columns: minmax(0, 1fr); } }
 .imagenes { display: flex; flex-wrap: wrap; gap: 24px; margin-bottom: 40px; }
 .imagenes img { flex: calc(var(--r) * 10) 1 0; width: 0; min-width: min(100%, 220px); object-fit: cover; }
 .imagenes:not(.fila) img:nth-last-child(n+4), .imagenes:not(.fila) img:nth-last-child(n+4) ~ img { min-width: 40%; }

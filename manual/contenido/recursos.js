@@ -25,5 +25,19 @@ MANUAL.recursosGraficos = [
   { id: "degradados", carpeta: "recursos", titulo: "Degradados", items: [
     { archivo: "degradado-noche", fondo: "noche", ancho: "100%", nombre: "Noche", texto: "Horizontal. Todo fondo noche en pantalla." },
     { archivo: "degradado-reels", formato: "png", fondo: "noche", ancho: "100%", nombre: "Noche para Reels", texto: "Más oscuro arriba a la izquierda. PNG de 1080 × 1920 px." }
+  ] },
+  { id: "perfiles", carpeta: "redes", pieza: true, titulo: "Fotos de perfil", items: [
+    { archivo: "perfil-bpet-noche", fondo: "suave", ancho: "100%", nombre: "BPet, noche", texto: "Con el degradado." },
+    { archivo: "perfil-bpet-menta", fondo: "suave", ancho: "100%", nombre: "BPet, menta", texto: "Fondo pleno." },
+    { archivo: "perfil-bpet-blanco", fondo: "suave", ancho: "100%", nombre: "BPet, blanco", texto: "Fondo pleno." },
+    { archivo: "perfil-bp-noche", fondo: "suave", ancho: "100%", nombre: "BP, noche", texto: "Con el degradado." },
+    { archivo: "perfil-bp-menta", fondo: "suave", ancho: "100%", nombre: "BP, menta", texto: "Fondo pleno." },
+    { archivo: "perfil-bp-blanco", fondo: "suave", ancho: "100%", nombre: "BP, blanco", texto: "Fondo pleno." }
+  ] },
+  { id: "banners", carpeta: "redes", pieza: true, titulo: "Banners", items: [
+    { archivo: "banner-logotipo-noche", fondo: "suave", ancho: "100%", nombre: "Logotipo, noche", texto: "El logotipo primero, con la frase debajo." },
+    { archivo: "banner-frase-noche", fondo: "suave", ancho: "100%", nombre: "Frase, noche", texto: "La frase primero, con el logotipo como firma." },
+    { archivo: "banner-logotipo-blanco", fondo: "suave", ancho: "100%", nombre: "Logotipo, blanco", texto: "El logotipo primero, con la frase debajo." },
+    { archivo: "banner-frase-blanco", fondo: "suave", ancho: "100%", nombre: "Frase, blanco", texto: "La frase primero, con el logotipo como firma." }
   ] }
 ];

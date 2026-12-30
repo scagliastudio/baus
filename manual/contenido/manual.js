@@ -1,5 +1,5 @@
 window.MANUAL = {
-  version: "1.6",
+  version: "1.7",
   fecha: "30 de diciembre de 2026",
   bajada: "Una guía simple para usar la marca BausPet.",
   capitulos: [

@@ -44,8 +44,12 @@ MANUAL.capitulos.find(c => c.id === "descargas").secciones = [
   { id: "recursos", nombre: "Etiquetas y degradados", estado: "aprobado", titulo: "Etiquetas y degradados.",
     texto: "SVG editables y PNG con fondo transparente. El degradado de Reels va solo en PNG.",
     bloques: [{ tipo: "recursosArchivos", grupos: ["etiquetas", "degradados"] }] },
+  { id: "redes", nombre: "Perfiles y banners", estado: "aprobado", titulo: "Perfiles y banners.",
+    texto: "PNG para subir, al doble del tamaño: 1000 × 1000 px los perfiles y 1702 × 630 px los banners. SVG para editar, con los textos en trazos.",
+    bloques: [{ tipo: "recursosArchivos", grupos: ["perfiles", "banners"] }] },
   { id: "historial", nombre: "Historial", estado: "aprobado", titulo: "Historial.",
     bloques: [{ tipo: "historial", items: [
+      { version: "1.7", fecha: "30 de diciembre de 2026", texto: "Fotos de perfil y banners para redes, en Composiciones y para descargar." },
       { version: "1.6", fecha: "30 de diciembre de 2026", texto: "Historia nueva en Esencia, la misma de la landing." },
       { version: "1.5", fecha: "30 de diciembre de 2026", texto: "«Siempre» en lugar de «toda su vida» en misión, propósito y frases listas para usar." },
       { version: "1.4", fecha: "30 de diciembre de 2026", texto: "Ajustes del cliente: «Para cuidarlos siempre.», más de 20 años en salud, «días de espera» en voz y tono y capturas nuevas de la landing." },

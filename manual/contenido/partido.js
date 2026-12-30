@@ -113,7 +113,7 @@ MANUAL.niveles = {
         { tipo: "puntos", items: [
           { titulo: "Nunca con una foto adentro", texto: "Para eso están las <a href=\"#partido-mascaras\">máscaras de foto</a>, que son más sutiles." },
           { titulo: "Sin relleno", texto: "Solo línea de 2 px." },
-          { titulo: "Una por pieza", texto: "O una forma, o elipses. No se mezclan." },
+          { titulo: "Sin mezclar", texto: "En una misma pieza, o formas o elipses. En los <a href=\"#partido-composiciones\">banners</a>, van en esquinas opuestas." },
           { titulo: "En la landing no van", texto: "Ahí la miscelánea son solo las elipses." }
         ] },
         { tipo: "formas" }
@@ -184,6 +184,13 @@ MANUAL.niveles = {
               { titulo: "Destacado", texto: "Sobre noche, en menta y con Atkinson itálica." },
               { titulo: "El tema, en una píldora", texto: "Opcional, arriba del titular. Plena en menta sobre blanco, o en línea sobre noche." },
               { titulo: "Sin logotipo ni sitio", texto: "La portada se ve dentro del perfil, junto al nombre y al avatar." }
+            ] },
+            { tipo: "recursos", grupos: ["perfiles", "banners"] },
+            { tipo: "puntos", items: [
+              { titulo: "Perfil: BPet o BP", texto: "Las versiones cortas del logotipo, centradas y con aire alrededor. Miden 500 × 500 px." },
+              { titulo: "Tres fondos de perfil", texto: "Noche con el degradado, menta o blanco." },
+              { titulo: "Banner: un solo mensaje", texto: "Logotipo y «Cuidarlos nos mueve», centrados. Miden 851 × 315 px." },
+              { titulo: "Formas en las esquinas", texto: "En línea y en dos esquinas opuestas: menta sobre noche, verde sobre blanco." }
             ] } ] },
           { nombre: "Vía pública", bloques: [
             { tipo: "imagenes", items: [
