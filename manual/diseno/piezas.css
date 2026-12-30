@@ -116,3 +116,25 @@
 @keyframes sube { from { opacity: 0; transform: translateY(28px); } }
 
 @media (max-width: 760px) { .piezas > li { grid-template-columns: minmax(0, 1fr); } }
+
+/* Firma animada. Las medidas salen del ancho de la escena; el aire entre logotipo y frase es la «B». */
+.firmas .fichas { width: 100%; }
+.firma-escena { --logo: 40cqw; container-type: inline-size; position: relative; aspect-ratio: 16 / 9; display: grid; place-content: center; justify-items: center; overflow: hidden; }
+.firma-logo { display: block; width: var(--logo); height: auto; overflow: visible; }
+.firma-frase { margin: calc(var(--logo) * .183) 0 0; font: 400 calc(var(--logo) * .098)/1.2 var(--informativa); letter-spacing: -.02em; white-space: nowrap; }
+.firma-frase span, .firma-frase em { display: inline-block; }
+.firma-frase em { font: 600 1em/1.2 var(--afectiva); letter-spacing: -.01em; }
+.apertura-marca { background: var(--blanco); outline: 1px solid var(--linea); outline-offset: -1px; } .apertura-marca .baus { fill: var(--noche); } .apertura-marca .pet { fill: var(--verde); }
+.cierre-marca { background: var(--degradado); color: var(--blanco); } .cierre-marca .baus { fill: var(--blanco); } .cierre-marca .pet, .cierre-marca em { fill: var(--menta); color: var(--menta); }
+@media (prefers-reduced-motion: no-preference) {
+  .apertura-marca path { animation: firma-letra .9s calc(.2s + var(--n) * .07s) var(--curva) both; }
+  .cierre-marca path { animation: aparece .9s .2s ease-out both; }
+  .cierre-marca .firma-logo { animation: firma-lugar 1s 1.3s cubic-bezier(.6, 0, .2, 1) both; }
+  .cierre-marca .firma-frase span { animation: firma-frase .9s 1.9s var(--curva) both; }
+  .cierre-marca .firma-frase em { animation: firma-frase .9s 2.25s var(--curva) both; }
+  .firma-escena:not(.animada) * { animation-play-state: paused; }
+}
+@keyframes firma-letra { from { opacity: 0; transform: translateY(26px); } }
+@keyframes firma-lugar { from { transform: translateY(calc(var(--logo) * .15)); } }
+@keyframes firma-frase { from { opacity: 0; transform: translateY(.35em); } }
+.firmas-texto { max-width: 62ch; color: var(--texto-suave); }

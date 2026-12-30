@@ -357,7 +357,18 @@ MANUAL.niveles = {
       titulo: "Un gesto breve,", acento: "y después calma.",
       texto: "El movimiento ordena la lectura: aparece una vez, cuando el bloque entra en pantalla, y no se repite.",
       bloques: [
-        { tipo: "motion" },
+        { tipo: "firma", titulo: "Firma animada", texto: "Apertura y cierre para videos y reels. El logotipo no gira, no rebota y no se deforma.", items: [
+          { escena: "apertura", nombre: "Apertura", texto: "El logotipo entra letra por letra y se queda quieto.", videos: [{ nombre: "horizontal", archivo: "bauspet-apertura-horizontal" }, { nombre: "vertical", archivo: "bauspet-apertura-vertical" }] },
+          { escena: "cierre", nombre: "Cierre", texto: "El logotipo aparece, sube y deja lugar a la frase. Termina con «Cuidarlos nos mueve».", videos: [{ nombre: "horizontal", archivo: "bauspet-cierre-horizontal" }, { nombre: "vertical", archivo: "bauspet-cierre-vertical" }] }
+        ] },
+        { tipo: "tabla", titulo: "Tiempos de la firma", columnas: ["Paso", "Movimiento", "Duración"], filas: [
+          ["Apertura, letras", "Suben apenas y aparecen, de la B a la t", "0,9 s, con 0,07 s entre cada una"],
+          ["Cierre, logotipo", "Aparece entero, sin desplazarse", "0,9 s"],
+          ["Cierre, espacio", "El logotipo sube hasta su lugar", "1 s, después de 1,3 s"],
+          ["Cierre, frase", "Entra «Cuidarlos» y después «nos mueve»", "0,9 s, con 0,35 s entre las dos"],
+          ["Final", "Todo queda quieto", "2 s como mínimo"]
+        ], nota: "Videos en MP4, sin sonido, a 30 cuadros por segundo: 1920 × 1080 y 1080 × 1920 px." },
+        { tipo: "motion", titulo: "Movimiento en la landing" },
         { tipo: "tabla", columnas: ["Elemento", "Movimiento", "Duración"], filas: [
           ["Titulares", "Entran palabra por palabra", "0,8 s, con 0,045 s entre cada una"],
           ["Bloques y tarjetas", "Suben 28 px y aparecen, uno detrás del otro", "0,7 s, con 0,09 s entre cada uno"],

@@ -53,7 +53,9 @@
     degradados: b => `${sub(b)}<ul class="fichas degradados">${b.items.map(i => `<li><div class="degradado ${i.token}"></div><h3>${i.nombre}</h3><p>${i.texto}</p><p>${i.pasos}</p>${recurso(i.archivo, i.nombre, i.formato)}</li>`).join("")}</ul>`,
     contraste: b => `${sub(b)}<ul class="contraste">${b.items.map(i => `<li><span class="aa-par" style="color:var(--${i.texto});background:var(--${i.fondo})" aria-hidden="true">Aa</span><strong>${i.nombre}</strong><span>${i.valor}</span><p>${i.uso}</p></li>`).join("")}</ul><p class="nota">${b.nota}</p>`,
     piezas: b => `<ul class="piezas">${b.items.map(i => `<li><div class="ficha-pieza"><h3>${i.titulo}</h3><p>${i.texto}</p><ul>${i.datos.map(d => `<li>${d}</li>`).join("")}</ul>${i.recurso ? recurso(i.recurso, i.titulo) : ""}</div><div class="escenas">${PIEZAS[i.pieza]()}</div></li>`).join("")}</ul>`,
-    motion: () => `<div class="motion"><div class="escena animada">${PIEZAS.conMiscelanea()}</div><button type="button" class="p-boton secundario" data-repetir>Ver de nuevo</button></div>`,
+    // Apertura y cierre del logotipo. Se mueven al entrar en pantalla y con el botón; en video, para descargar.
+    firma: b => `${sub(b)}<div class="motion firmas"><p class="firmas-texto">${b.texto}</p><ul class="fichas">${b.items.map(i => `<li>${FIRMA[i.escena]()}<h3>${i.nombre}</h3><p>${i.texto}</p><div class="bajadas">${i.videos.map(v => `<a class="bajar" href="descargas/motion/${v.archivo}.mp4" download="${v.archivo}.mp4" aria-label="Descargar ${i.nombre}, ${v.nombre}, en MP4">MP4 ${v.nombre}</a>`).join("")}</div></li>`).join("")}</ul><button type="button" class="p-boton secundario" data-repetir>Ver de nuevo</button></div>`,
+    motion: b => `${sub(b)}<div class="motion"><div class="escena animada">${PIEZAS.conMiscelanea()}</div><button type="button" class="p-boton secundario" data-repetir>Ver de nuevo</button></div>`,
     ecosistema: b => `<ul class="ecosistema">${b.items.map(i => `<li${i.activa ? ' class="activa"' : ""}><p>${i.rol}</p><img src="${i.img}" alt="${i.alt}"></li>`).join("")}</ul>`,
     // El área se dibuja con la "B" del propio archivo: sus primeros 174 × 214 px.
     resguardo: b => `<div class="resguardos">${b.items.map(({ logo, alt, ancho: w, alto: h }) => {
@@ -138,6 +140,8 @@
   };
   const mirar = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) marcar(e.target.id); }, { rootMargin: "-20% 0px -70% 0px" });
 
+  const entrar = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.classList.add("animada"); entrar.unobserve(e.target); } }, { threshold: .5 });
+
   document.addEventListener("change", e => {
     const g = e.target.closest(".formatos");
     if (g) g.querySelectorAll(".formato").forEach((f, n) => { f.hidden = n !== +e.target.value; });
@@ -158,6 +162,8 @@
       document.title = cap ? `${cap.titulo} | Manual de marca BausPet` : "Manual de marca BausPet";
       for (const li of document.querySelectorAll("#menu [data-cap]")) li.classList.toggle("activo", li.dataset.cap === vista);
       for (const s of document.querySelectorAll(".seccion")) mirar.observe(s);
+      entrar.disconnect();
+      for (const f of document.querySelectorAll(".firma-escena")) entrar.observe(f);
       if (!primera) $("#contenido").focus({ preventScroll: true });
     }
     menu(false);
@@ -217,7 +223,10 @@
   document.addEventListener("click", async e => {
     const c = e.target.closest("[data-copiar]"), r = e.target.closest("[data-repetir]");
     if (c) return navigator.clipboard.writeText(c.dataset.copiar).then(() => avisar(`${c.dataset.copiar} copiado`), () => avisar("No se pudo copiar. Seleccioná el código."));
-    if (r) { const x = r.closest(".motion").querySelector(".escena"); x.classList.remove("animada"); void x.offsetWidth; return x.classList.add("animada"); }
+    if (r) { for (const x of r.closest(".motion").querySelectorAll(".escena")) {
+      x.classList.remove("animada"); void x.offsetWidth; x.classList.add("animada");
+      for (const a of x.getAnimations({ subtree: true })) { a.currentTime = 0; a.play(); }
+    } return; }
     const b = e.target.closest(".bajar");
     if (!b || (b.localName === "a" && !window.claude?.use)) return;
     e.preventDefault();
